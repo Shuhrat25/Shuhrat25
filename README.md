@@ -42,12 +42,12 @@ In Mahoratli pedagog I strengthened role checks, login and upload limits, HTML s
 - **Backend & Data:** Node.js, Express, Python, FastAPI, LangGraph, REST APIs, PostgreSQL, Redis, pgvector, Prisma, Drizzle, WebSocket, Socket.IO.
 - **DevOps & Infrastructure:** Docker, Linux, Git, GitHub, Vercel, Render.
 - **3D Web & Interactive:** Three.js, React Three Fiber, GSAP, GLSL.
-- **Additional Experience:** Django, aiogram 3, Kotlin, Jetpack Compose, Room, Retrofit, Flutter.
+- **Additional Experience:** Django, aiogram 3, Kotlin, Jetpack Compose, Room, Retrofit.
 - **Integration Practice:** connected Salesforce to [TalentPulse](https://github.com/Shuhrat25/cv-management-system) using OAuth client credentials. Read-only API access works in the [live demo](https://cv-management-system-57ra-dun.vercel.app/), where visitors can verify the connection and see the server check time. CRM writes remain disabled; CRM data and profile export require a dedicated integration administrator. Odoo Community connector prepared, with installation deferred; Power Automate ticket payloads prepared, with the external flow unconnected.
 
 ## AI tools and productivity
 
-I use Codex, Claude Code and Antigravity in development, work with Microsoft Office, and have learned AI image and video generation.
+I use Codex, Claude Code and Antigravity in development, work with Microsoft Office, regularly use Higgsfield, and have experience generating panoramic 360° VR videos in ComfyUI (Wan 2.2, LTX 2 / 2.3 / 2.5, MiniMax H3, Quenty 3 models; examples on [YouTube](https://www.youtube.com/@shuhratabdurahmonov7783)).
 
 ## CARDINAL
 
